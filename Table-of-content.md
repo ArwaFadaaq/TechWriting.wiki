@@ -1,1 +1,2 @@
-Welcome to the TechWriting wiki!
+1. [Functional Documentaion](https://github.com/ArwaFadaaq/TechWriting/wiki/Functional-Documentaion)
+2. [Task-oriented Documentaion](#)
