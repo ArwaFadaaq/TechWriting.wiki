@@ -1,2 +1,2 @@
-1. [Functional Documentaion](#Functional-Documentaion)
+1. [Functional Documentaion](#functional-documentaion)
 2. [Task-oriented Documentaion](#)
