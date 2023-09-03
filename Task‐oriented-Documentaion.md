@@ -48,7 +48,9 @@
 4- Click on the equal sign (=) and the result will appear on the screen
 
 ## For more information
-<div align=“left”>
-<a href=“https://youtu.be/x-2HjO4iGXI?si=4xp3KemyydG0Exyd”>
- </a>
+
+<div align="left">  
+ <a href="https://www.youtube.com/watch?v=x-2HjO4iGXI">  
+  <img src="https://img.youtube.com/vi/x-2HjO4iGXI/0.jpg" style="width:100%;">  
+ </a>  
 </div>
