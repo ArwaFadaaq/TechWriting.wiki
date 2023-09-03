@@ -50,6 +50,5 @@
 ## For more information
 <div align=“left”>
 <a href=“https://youtu.be/x-2HjO4iGXI?si=4xp3KemyydG0Exyd”>
-<img src="https://img.youtube.com/vi/4xp3KemyydG0Exyd/0.jpg" style="width:100%;">  
  </a>
 </div>
